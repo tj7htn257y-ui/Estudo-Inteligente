@@ -1,4 +1,563 @@
 {
-  "versao": 3,
-  "editais": []
+  "versao": 4,
+  "editais": [
+    {
+      "id": "tjsp-escrevente-02-2026",
+      "titulo": "TJSP Escrevente Técnico Judiciário — Edital nº 02/2026",
+      "termos": [
+        "tjsp",
+        "escrevente",
+        "técnico judiciário",
+        "tecnico judiciario",
+        "02/2026",
+        "vunesp",
+        "tribunal de justiça"
+      ],
+      "materias": [
+        {
+          "titulo": "Quiridão — TJSP Escrevente — visão da prova",
+          "texto": "Concurso TJSP Escrevente Técnico Judiciário, Edital 02/2026, cadastro de reserva, ensino médio, jornada de quarenta horas e vencimentos de seis mil setecentos e oitenta e dois reais e cinquenta e quatro centavos mais auxílios. Inscrições de vinte e oito de outubro a dez de dezembro de dois mil e vinte e seis. Prova objetiva e redação previstas para quatorze de março de dois mil e vinte e sete, no período vespertino, com duração máxima de cinco horas. A objetiva tem setenta questões de cinco alternativas: Língua Portuguesa dezesseis, Conhecimentos em Direito trinta, Atualidades quatro, Matemática quatro, Informática nove e Raciocínio Lógico sete. Português e Direito são eliminatórios, exigindo pelo menos cinquenta por cento em cada bloco. Conhecimentos Gerais é classificatório. Para habilitar, nota final mínima de cinco pontos no conjunto. A redação é dissertativo-argumentativa e eliminatória.",
+          "resumo": [
+            "Cargo: Escrevente Técnico Judiciário, cadastro de reserva, ensino médio, 40h semanais.",
+            "Prova prevista: 14/03/2027, tarde, objetiva + redação, até 5 horas.",
+            "Objetiva: 70 questões — Português 16, Direito 30, Atualidades 4, Matemática 4, Informática 9, Raciocínio Lógico 7.",
+            "Português e Direito eliminatórios: mínimo de 50% em cada bloco.",
+            "Conhecimentos Gerais é só classificatório.",
+            "Nota final mínima na objetiva: 5 pontos no conjunto.",
+            "Redação dissertativo-argumentativa, eliminatória.",
+            "Prioridade de estudo: Direito e Português primeiro, sem zerar Informática e Lógica."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Quantos pontos mínimos em Português e Direito?",
+              "resposta": "50% das questões de cada bloco."
+            },
+            {
+              "pergunta": "Quantas questões tem a prova objetiva?",
+              "resposta": "70 questões."
+            },
+            {
+              "pergunta": "Qual bloco é só classificatório?",
+              "resposta": "Bloco III, Conhecimentos Gerais."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Para não ser eliminado na objetiva, é preciso:",
+              "alternativas": [
+                "Acertar 50% em Português e 50% em Direito",
+                "Acertar tudo em Matemática",
+                "Só fazer a redação",
+                "Acertar 50% em Atualidades"
+              ],
+              "correta": 0,
+              "explicacao": "Português e Direito são blocos eliminatórios."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Língua Portuguesa — 16 questões",
+          "texto": "O edital cobra análise, compreensão e interpretação de textos verbais, não verbais, literários e não literários. É preciso separar informação literal, que está escrita, de inferência, que se conclui do texto. Também caem ponto de vista do autor, relações entre ideias, coesão, significação contextual, sinônimos, antônimos, sentido próprio e figurado. Na gramática, classes de palavras e o sentido que criam, concordância verbal e nominal, regência verbal e nominal, colocação pronominal, crase e pontuação. Estratégia VUNESP: ler o comando antes das alternativas, voltar ao trecho citado e eliminar alternativa que extrapola, reduz ou troca a ideia do texto.",
+          "resumo": [
+            "Interpretação: literal é o que está escrito; inferência é conclusão sustentada pelo texto.",
+            "Ponto de vista do autor aparece em escolhas de palavras e argumentos.",
+            "Coesão liga ideias por pronomes, conjunções e retomadas.",
+            "Significação depende do contexto; sinônimo perfeito quase não existe.",
+            "Classes de palavras caem pelo emprego e sentido, não só pelo nome.",
+            "Concordância: verbo concorda com sujeito; adjetivo/artigo com substantivo.",
+            "Regência: verbo e nome pedem preposição certa.",
+            "Crase é a + a, quando há preposição e artigo feminino.",
+            "Pontuação muda sentido: vírgula separa, explica e isola termos."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Qual a diferença entre informação literal e inferência?",
+              "resposta": "Literal está escrita; inferência é conclusão a partir do texto."
+            },
+            {
+              "pergunta": "Crase acontece quando?",
+              "resposta": "Preposição a encontra artigo feminino a."
+            },
+            {
+              "pergunta": "Em interpretação, alternativa errada comum faz o quê?",
+              "resposta": "Extrapola, reduz ou troca a ideia do texto."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Assinale a frase com crase correta:",
+              "alternativas": [
+                "Fui a praia ontem",
+                "Fui à praia ontem",
+                "Fui á praia ontem",
+                "Fui a à praia ontem"
+              ],
+              "correta": 1,
+              "explicacao": "Ir a + a praia = à praia."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Redação — dissertativo-argumentativa",
+          "texto": "A redação pede texto dissertativo-argumentativo em prosa, coerente, coeso e na norma-padrão, a partir de textos auxiliares. Fuga completa ao tema ou ao gênero zera a prova. A estrutura é introdução com tese, desenvolvimento com argumentos e conclusão decorrente do que foi defendido. É preciso posicionamento claro, autonomia em relação aos textos de apoio, repertório pertinente e encadeamento das ideias. Evitar primeira pessoa do singular, segunda pessoa e referência direta à proposta, como dizer texto um ou frase temática. Contradição, falta de tese e conclusão solta prejudicam coerência.",
+          "resumo": [
+            "Gênero: dissertação-argumentativa em prosa.",
+            "Fuga total ao tema ou ao gênero = nota zero.",
+            "Introdução apresenta tema e tese.",
+            "Desenvolvimento sustenta a tese com argumentos e repertório.",
+            "Conclusão retoma e fecha, sem ideia nova solta.",
+            "Texto precisa ter autonomia: não depender dos textos de apoio.",
+            "Evitar eu, você e referência direta à proposta.",
+            "Coesão liga parágrafos e ideias sem contradição."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Qual é a estrutura básica?",
+              "resposta": "Introdução, desenvolvimento e conclusão."
+            },
+            {
+              "pergunta": "O que zera a redação?",
+              "resposta": "Fuga completa ao tema ou ao gênero."
+            },
+            {
+              "pergunta": "A conclusão pode trazer ideia totalmente nova?",
+              "resposta": "Não; deve decorrer do que foi defendido."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Na redação do TJSP, deve-se evitar principalmente:",
+              "alternativas": [
+                "Tese clara",
+                "Primeira pessoa do singular e referência direta à proposta",
+                "Conclusão",
+                "Argumentos"
+              ],
+              "correta": 1,
+              "explicacao": "O edital indica penalidade para esses usos."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Penal — artigos do edital",
+          "texto": "O edital cobra Código Penal nos artigos duzentos e noventa e três a trezentos e cinco, trezentos e sete, trezentos e oito, trezentos e onze A, trezentos e doze a trezentos e dezessete, trezentos e dezenove a trezentos e trinta e três, trezentos e trinta e seis, trezentos e trinta e sete, trezentos e trinta e nove a trezentos e quarenta e sete, trezentos e cinquenta e sete e trezentos e cinquenta e nove. São principalmente crimes contra a fé pública, contra a Administração Pública e contra a administração da Justiça. Estudar sujeito ativo, conduta, elemento subjetivo, consumação, forma qualificada e aumento de pena. Peculato é apropriar ou desviar bem público por funcionário. Concussão é exigir vantagem indevida. Corrupção passiva é solicitar ou receber vantagem. Prevaricação é retardar ou deixar de praticar ato para satisfazer interesse pessoal. Advocacia administrativa é patrocinar interesse privado perante a Administração usando a qualidade de funcionário.",
+          "resumo": [
+            "Foco: fé pública, Administração Pública e administração da Justiça.",
+            "Estudar por artigo: conduta, sujeito, dolo/culpa, consumação e qualificadora.",
+            "Peculato: funcionário apropria/desvia bem público em sua posse.",
+            "Concussão: exigir vantagem indevida.",
+            "Corrupção passiva: solicitar/receber vantagem indevida.",
+            "Prevaricação: retardar/omitir ato por interesse ou sentimento pessoal.",
+            "Advocacia administrativa: patrocinar interesse privado usando o cargo.",
+            "Falso testemunho/perícia e coação no curso do processo são temas clássicos."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Peculato é o quê?",
+              "resposta": "Funcionário apropriar ou desviar bem público que possui em razão do cargo."
+            },
+            {
+              "pergunta": "Concussão difere da corrupção passiva como?",
+              "resposta": "Concussão é exigir; corrupção passiva é solicitar ou receber."
+            },
+            {
+              "pergunta": "Prevaricação exige qual finalidade?",
+              "resposta": "Satisfazer interesse ou sentimento pessoal."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Funcionário exige dinheiro para liberar documento. Em tese:",
+              "alternativas": [
+                "Concussão",
+                "Prevaricação",
+                "Peculato culposo",
+                "Advocacia administrativa"
+              ],
+              "correta": 0,
+              "explicacao": "Exigir vantagem indevida em razão da função é concussão."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Processual Penal — artigos do edital",
+          "texto": "O edital cobra Código de Processo Penal nos artigos duzentos e cinquenta e um a duzentos e cinquenta e oito, duzentos e sessenta e um a duzentos e sessenta e sete, duzentos e setenta e quatro, trezentos e cinquenta e um a trezentos e setenta e dois, trezentos e noventa e quatro a quatrocentos e noventa e sete, quinhentos e trinta e um a quinhentos e trinta e oito, quinhentos e quarenta e um a quinhentos e quarenta e oito, quinhentos e setenta e quatro a seiscentos e sessenta e sete, além da Lei nove mil e noventa e nove nos artigos sessenta a oitenta e três, oitenta e oito e oitenta e nove. Temas: juiz, Ministério Público, acusado, defensor, assistente, citação e intimação, processo comum, procedimentos especiais, nulidades, recursos e Juizados Especiais Criminais. No Juizado, infração de menor potencial ofensivo tem pena máxima até dois anos, com composição civil, transação penal e suspensão condicional do processo quando cabíveis.",
+          "resumo": [
+            "Estudar sujeitos do processo: juiz, MP, acusado, defensor e assistente.",
+            "Citação chama o réu ao processo; intimação comunica ato.",
+            "Procedimento comum é a regra; especiais têm rito próprio.",
+            "Nulidade depende de prejuízo e momento de arguição.",
+            "Recursos: apelação, recurso em sentido estrito, embargos e agravo em execução.",
+            "Juizado Criminal: menor potencial ofensivo, pena máxima até 2 anos.",
+            "Transação penal evita processo com condições aceitas.",
+            "Suspensão condicional do processo tem requisitos e período de prova."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Citação serve para quê?",
+              "resposta": "Chamar o réu para se defender no processo."
+            },
+            {
+              "pergunta": "Menor potencial ofensivo vai até qual pena máxima?",
+              "resposta": "2 anos."
+            },
+            {
+              "pergunta": "Transação penal acontece quando?",
+              "resposta": "Antes do processo, com proposta aceita e homologada."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Infração com pena máxima de 1 ano, em regra, vai para:",
+              "alternativas": [
+                "Juizado Especial Criminal",
+                "Tribunal do Júri",
+                "Justiça Federal sempre",
+                "Vara da Fazenda"
+              ],
+              "correta": 0,
+              "explicacao": "É infração de menor potencial ofensivo."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Processual Civil — artigos do edital",
+          "texto": "O edital cobra Código de Processo Civil nos artigos cento e quarenta e quatro a cento e cinquenta e cinco, cento e oitenta e oito a duzentos e setenta e cinco, duzentos e noventa e quatro a trezentos e onze, trezentos e dezoito a quinhentos e trinta e oito e novecentos e noventa e quatro a mil e vinte e seis. Também Lei nove mil e noventa e nove artigos terceiro a dezenove e Lei doze mil cento e cinquenta e três. Temas: impedimento e suspeição, atos processuais, prazos, comunicação dos atos, tutela provisória, petição inicial, contestação, revelia, provas, sentença, coisa julgada, cumprimento, execução, recursos e Juizados Especiais Cíveis. Prazo processual em dias conta só dias úteis. Tutela de urgência exige probabilidade do direito e perigo de dano ou risco ao resultado útil. Tutela de evidência dispensa perigo em hipóteses legais.",
+          "resumo": [
+            "Impedimento é objetivo; suspeição envolve parcialidade presumida.",
+            "Prazos em dias: contam-se dias úteis.",
+            "Tutela de urgência: probabilidade do direito + perigo de dano.",
+            "Tutela de evidência: hipóteses legais, sem exigir perigo.",
+            "Petição inicial precisa fatos, fundamentos e pedido.",
+            "Contestação concentra defesa; revelia pode presumir fatos.",
+            "Sentença resolve mérito ou extingue sem mérito.",
+            "Recursos: apelação contra sentença; agravo de instrumento em hipóteses legais.",
+            "Juizado Cível busca simplicidade, oralidade, informalidade, economia e celeridade."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Prazo em dias no CPC conta como?",
+              "resposta": "Somente dias úteis."
+            },
+            {
+              "pergunta": "Tutela de urgência exige o quê?",
+              "resposta": "Probabilidade do direito e perigo de dano/risco ao resultado."
+            },
+            {
+              "pergunta": "Apelação ataca qual decisão?",
+              "resposta": "Sentença."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "A tutela de urgência exige:",
+              "alternativas": [
+                "Probabilidade do direito e perigo de dano",
+                "Só urgência alegada",
+                "Sentença transitada",
+                "Acordo das partes"
+              ],
+              "correta": 0,
+              "explicacao": "São os dois requisitos clássicos."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Constitucional — títulos do edital",
+          "texto": "O edital cobra Constituição Federal Título Dois capítulos um, dois e três, Título Três capítulo sete seções um e dois, e artigo noventa e dois. Isso inclui direitos e deveres individuais e coletivos, direitos sociais, nacionalidade, Administração Pública e órgãos do Poder Judiciário. Artigo quinto traz igualdade, legalidade, liberdade, inviolabilidade do domicílio, sigilo, devido processo, contraditório, ampla defesa, juiz natural e proibição de prova ilícita. Direitos sociais incluem educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e infância e assistência. Administração Pública segue legalidade, impessoalidade, moralidade, publicidade e eficiência. Cargo público exige concurso, ressalvadas nomeações em comissão previstas em lei.",
+          "resumo": [
+            "Artigo 5º: direitos individuais e coletivos.",
+            "Ninguém é obrigado a fazer ou deixar de fazer senão em virtude de lei.",
+            "Casa é asilo inviolável, com exceções constitucionais.",
+            "Devido processo, contraditório e ampla defesa são garantias centrais.",
+            "Prova ilícita é inadmissível no processo.",
+            "Direitos sociais estão principalmente no artigo 6º.",
+            "Administração Pública: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+            "Investidura em cargo público depende de concurso, salvo comissão legal.",
+            "Artigo 92 lista órgãos do Poder Judiciário."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Quais são os princípios do artigo 37?",
+              "resposta": "Legalidade, impessoalidade, moralidade, publicidade e eficiência."
+            },
+            {
+              "pergunta": "Prova obtida por meio ilícito pode ser usada?",
+              "resposta": "Não, é inadmissível."
+            },
+            {
+              "pergunta": "Cargo efetivo exige o quê?",
+              "resposta": "Aprovação prévia em concurso público."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "O princípio LIMPE significa:",
+              "alternativas": [
+                "Legalidade, impessoalidade, moralidade, publicidade e eficiência",
+                "Liberdade e igualdade apenas",
+                "Lei, imposto e processo",
+                "Legalidade e mérito somente"
+              ],
+              "correta": 0,
+              "explicacao": "São os princípios expressos da Administração Pública."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Administrativo — Estatuto e Improbidade",
+          "texto": "O edital cobra Estatuto dos Funcionários Públicos Civis de São Paulo, Lei dez mil duzentos e sessenta e um de mil novecentos e sessenta e oito, artigos primeiro a oitenta e seis, cento e setenta e um a cento e setenta e cinco e duzentos e trinta e nove a trezentos e vinte e três, além da Lei de Improbidade Administrativa oito mil quatrocentos e vinte e nove. Estudar provimento, posse, exercício, estabilidade, férias, licenças, direitos, deveres, proibições, responsabilidades e processo disciplinar. Improbidade exige conduta dolosa nas hipóteses atuais, com atos de enriquecimento ilícito, prejuízo ao erário e violação de princípios. Sanções podem incluir perda da função, suspensão dos direitos políticos, multa civil e proibição de contratar, conforme o tipo e a gravidade.",
+          "resumo": [
+            "Estatuto SP regula servidor estadual: provimento, posse, exercício e estabilidade.",
+            "Posse é aceitação formal; exercício é começar a trabalhar.",
+            "Estabilidade depende de tempo e avaliação conforme a Constituição.",
+            "Deveres: assiduidade, pontualidade, obediência legal e zelo.",
+            "Proibições protegem moralidade e dedicação ao serviço.",
+            "Processo disciplinar exige contraditório e ampla defesa.",
+            "Improbidade atual exige dolo.",
+            "Tipos: enriquecimento ilícito, prejuízo ao erário e violação de princípios.",
+            "Sanções variam por tipo, gravidade e decisão judicial."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Posse e exercício são iguais?",
+              "resposta": "Não. Posse é investidura formal; exercício é início das atividades."
+            },
+            {
+              "pergunta": "Improbidade administrativa exige dolo ou culpa?",
+              "resposta": "Dolo, nas hipóteses atuais da lei."
+            },
+            {
+              "pergunta": "Processo disciplinar exige quais garantias?",
+              "resposta": "Contraditório e ampla defesa."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Ato de improbidade por violação de princípios exige, em regra:",
+              "alternativas": [
+                "Dolo",
+                "Culpa leve",
+                "Erro de digitação",
+                "Apenas atraso"
+              ],
+              "correta": 0,
+              "explicacao": "A lei atual exige conduta dolosa."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Legislação Interna do TJSP",
+          "texto": "O edital cobra Resolução TJSP oitocentos e cinquenta de dois mil e vinte e um sobre teletrabalho, Resolução novecentos e sessenta e três de dois mil e vinte e cinco sobre governança e uso do eproc, Lei Complementar mil cento e onze de dois mil e dez do Plano de Cargos e Carreiras, Regimento Interno do TJSP e Normas da Corregedoria Geral da Justiça em capítulos indicados. A estratégia é ler os normativos pelos títulos, competências, prazos, responsabilidades e rotinas de cartório. Teletrabalho depende de autorização, metas, controle e não é direito absoluto. Eproc exige uso correto do sistema, peticionamento, sigilo, prazos e responsabilidade pelo acesso. Normas da Corregedoria tratam da rotina judicial e administrativa das unidades.",
+          "resumo": [
+            "Legislação interna cai por leitura direta dos normativos indicados.",
+            "Teletrabalho: autorização, metas, controle e revogação possível.",
+            "Eproc: sistema processual eletrônico, acesso pessoal e responsabilidade.",
+            "Plano de Cargos trata carreira, classes, níveis e evolução funcional.",
+            "Regimento Interno organiza Tribunal, órgãos, competências e sessões.",
+            "Normas da Corregedoria disciplinam rotinas de cartório e unidades.",
+            "Estudar prazos, responsáveis, proibições e exceções.",
+            "Não decorar tudo: mapear estrutura e temas repetidos em prova."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Teletrabalho é direito absoluto do servidor?",
+              "resposta": "Não; depende de autorização e cumprimento de regras/metas."
+            },
+            {
+              "pergunta": "Eproc é o quê?",
+              "resposta": "Sistema de processo eletrônico usado no TJSP."
+            },
+            {
+              "pergunta": "Normas da Corregedoria servem para quê?",
+              "resposta": "Disciplinar rotinas judiciais e administrativas das unidades."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Sobre teletrabalho no TJSP, o correto é:",
+              "alternativas": [
+                "Depende de autorização e controle",
+                "É automático para todos",
+                "Dispensa metas",
+                "Não pode ser revogado"
+              ],
+              "correta": 0,
+              "explicacao": "É regime autorizado e controlado."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Atualidades e Estatuto da Pessoa com Deficiência",
+          "texto": "Atualidades cobra fatos políticos, econômicos, sociais e culturais nacionais e internacionais a partir do primeiro semestre de dois mil e vinte e seis, divulgados na mídia local ou nacional. Também cobra Lei treze mil cento e quarenta e seis de dois mil e quinze, Estatuto da Pessoa com Deficiência, artigos primeiro a treze e trinta e quatro a trinta e oito. Pessoa com deficiência é quem tem impedimento de longo prazo que, em interação com barreiras, pode obstruir participação plena e efetiva na sociedade em igualdade de condições. A lei protege igualdade, não discriminação, acessibilidade, atendimento prioritário, direito à vida, habilitação, reabilitação, saúde, educação e trabalho. Acessibilidade é possibilidade de uso seguro e autônomo de espaços, mobiliários, equipamentos, transportes, informação e comunicação.",
+          "resumo": [
+            "Atualidades: fatos desde o 1º semestre de 2026, mídia local/nacional.",
+            "Estudar temas, não manchete isolada: política, economia, sociedade e cultura.",
+            "Deficiência envolve impedimento de longo prazo + barreiras.",
+            "Igualdade e não discriminação são bases do Estatuto.",
+            "Acessibilidade é uso seguro e autônomo.",
+            "Atendimento prioritário é direito previsto em lei.",
+            "Trabalho da pessoa com deficiência deve ser em ambiente acessível e inclusivo.",
+            "Barreira pode ser urbanística, arquitetônica, comunicacional, atitudinal ou tecnológica."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Deficiência depende só do impedimento?",
+              "resposta": "Não; também da interação com barreiras."
+            },
+            {
+              "pergunta": "Acessibilidade significa o quê?",
+              "resposta": "Uso seguro e autônomo de espaços, serviços, informação e comunicação."
+            },
+            {
+              "pergunta": "Atualidades cobra fatos desde quando?",
+              "resposta": "Primeiro semestre de 2026."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Barreira atitudinal é:",
+              "alternativas": [
+                "Atitude que impede participação em igualdade",
+                "Rampa quebrada",
+                "Falta de elevador",
+                "Site sem leitura"
+              ],
+              "correta": 0,
+              "explicacao": "É barreira ligada a atitudes e comportamentos."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Matemática — 4 questões",
+          "texto": "O edital cobra operações com números reais, mínimo múltiplo comum, máximo divisor comum, razão, proporção, porcentagem, regra de três simples e composta, média aritmética simples e ponderada, juros simples, equação de primeiro e segundo graus, sistema de equações, tabelas e gráficos, sistemas de medidas, geometria, perímetro, área, volume, ângulo, teorema de Pitágoras e situações-problema. Porcentagem é parte de cem. Regra de três direta mantém proporção; inversa inverte uma razão. Média ponderada multiplica cada valor pelo peso e divide pela soma dos pesos. Juros simples são capital vezes taxa vezes tempo. Pitágoras: hipotenusa ao quadrado igual soma dos quadrados dos catetos.",
+          "resumo": [
+            "Porcentagem: valor × percentual ÷ 100.",
+            "Razão compara duas grandezas por divisão.",
+            "Regra de três direta: aumentou um, aumenta o outro.",
+            "Regra de três inversa: aumentou um, diminui o outro.",
+            "Média ponderada considera pesos diferentes.",
+            "Juros simples: J = C × i × t.",
+            "Equação do 1º grau isola a incógnita.",
+            "Pitágoras: a² = b² + c².",
+            "Perímetro soma lados; área mede superfície; volume mede espaço.",
+            "Converter medidas antes de calcular."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Fórmula dos juros simples?",
+              "resposta": "J = C × i × t."
+            },
+            {
+              "pergunta": "Média ponderada divide por quê?",
+              "resposta": "Pela soma dos pesos."
+            },
+            {
+              "pergunta": "Teorema de Pitágoras?",
+              "resposta": "Hipotenusa ao quadrado = soma dos quadrados dos catetos."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "15% de 200 é:",
+              "alternativas": [
+                "15",
+                "20",
+                "30",
+                "45"
+              ],
+              "correta": 2,
+              "explicacao": "200 × 15 ÷ 100 = 30."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Informática — 9 questões",
+          "texto": "O edital cobra Windows dez ou superior, pastas, diretórios, arquivos, atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, menus, programas e Microsoft trezentos e sessenta e cinco. Word: documentos, edição, formatação, cabeçalhos, parágrafos, fontes, colunas, marcadores, tabelas, impressão, quebras, numeração, legendas, índices, objetos, campos e caixas de texto. Excel: células, linhas, colunas, planilhas, gráficos, tabelas, fórmulas, funções, macros, impressão, objetos, campos, quebras, dados externos e classificação. Também correio eletrônico, internet, URL, links, sites, busca, impressão de páginas, Teams e OneDrive. Atalhos clássicos: copiar, colar, recortar, desfazer, salvar e selecionar tudo.",
+          "resumo": [
+            "Windows: arquivos, pastas, atalhos, área de trabalho e transferência.",
+            "Ctrl+C copia, Ctrl+V cola, Ctrl+X recorta, Ctrl+Z desfaz, Ctrl+S salva.",
+            "Word formata texto, tabelas, cabeçalho, rodapé e numeração.",
+            "Excel trabalha com células, fórmulas, funções e gráficos.",
+            "Fórmula no Excel começa com sinal de igual.",
+            "SOMA adiciona; MÉDIA calcula média; SE testa condição.",
+            "E-mail: enviar, anexar, responder, encaminhar e organizar.",
+            "URL é endereço de recurso na internet.",
+            "Teams reúne chat, chamadas, grupos, reuniões e gravação.",
+            "OneDrive armazena e compartilha arquivos na nuvem."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Ctrl+Z faz o quê?",
+              "resposta": "Desfaz a última ação."
+            },
+            {
+              "pergunta": "Fórmula no Excel começa com qual sinal?",
+              "resposta": "Sinal de igual."
+            },
+            {
+              "pergunta": "OneDrive serve para quê?",
+              "resposta": "Armazenar e compartilhar arquivos na nuvem."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "No Excel, =SOMA(A1:A3) faz:",
+              "alternativas": [
+                "Soma A1, A2 e A3",
+                "Divide A1 por A3",
+                "Apaga A1:A3",
+                "Ordena A1:A3"
+              ],
+              "correta": 0,
+              "explicacao": "SOMA adiciona o intervalo."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Raciocínio Lógico — 7 questões",
+          "texto": "O edital cobra estrutura lógica das relações entre pessoas, lugares, coisas e eventos fictícios, dedução de novas informações, avaliação das condições, sequências numéricas e figurais, estruturas lógicas, lógica de argumentação e diagramas lógicos. Proposição é frase declarativa verdadeira ou falsa. Negação troca o valor lógico. Conectivos principais: e, ou, se então, se e somente se. Na condicional, só é falsa quando a primeira parte é verdadeira e a segunda é falsa. Todo A é B não significa todo B é A. Nenhum A é B exclui interseção. Algum A é B afirma existência de pelo menos um. Em sequência, procurar diferença, razão, alternância, quadrados, primos e padrão de posição.",
+          "resumo": [
+            "Proposição tem valor verdadeiro ou falso.",
+            "Negação inverte o valor lógico.",
+            "E exige as duas partes verdadeiras.",
+            "Ou inclusivo só é falso com as duas falsas.",
+            "Se P então Q só é falso com P verdadeiro e Q falso.",
+            "Todo A é B não garante todo B é A.",
+            "Nenhum A é B: conjuntos sem interseção.",
+            "Algum A é B: existe pelo menos um.",
+            "Sequência: olhar diferença, razão, alternância e posição.",
+            "Diagrama ajuda em todo, algum e nenhum."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Quando a condicional é falsa?",
+              "resposta": "Quando a primeira parte é verdadeira e a segunda é falsa."
+            },
+            {
+              "pergunta": "Todo A é B implica todo B é A?",
+              "resposta": "Não."
+            },
+            {
+              "pergunta": "Algum A é B significa o quê?",
+              "resposta": "Existe pelo menos um A que é B."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Se P é verdadeiro e Q é falso, P → Q é:",
+              "alternativas": [
+                "Verdadeiro",
+                "Falso",
+                "Indefinido",
+                "Sempre algum"
+              ],
+              "correta": 1,
+              "explicacao": "É o único caso falso da condicional."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

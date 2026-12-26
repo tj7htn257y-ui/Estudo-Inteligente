@@ -1,4 +1,4 @@
-const VERSION='3.5';let dados=JSON.parse(localStorage.getItem('estudoInteligente')||'{"nome":"","pastas":[]}');let pastaAtual=null,materiaAtual=null;
+const VERSION='3.6';let dados=JSON.parse(localStorage.getItem('estudoInteligente')||'{"nome":"","pastas":[]}');let pastaAtual=null,materiaAtual=null;
 const $=id=>document.getElementById(id);const salvar=()=>localStorage.setItem('estudoInteligente',JSON.stringify(dados));const esc=s=>(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function mostrar(id){['telaInicio','telaPasta','telaMateria','telaBackup','telaMemoria'].forEach(x=>$(x).classList.toggle('oculto',x!==id));window.scrollTo(0,0)}
 function renderNome(){$('nomeUsuario').value=dados.nome||'';$('cardNome').classList.toggle('oculto',!!dados.nome);$('bemVindo').style.display=dados.nome?'block':'none';$('bemVindo').textContent=dados.nome?'Bem-vindo, '+dados.nome:''}

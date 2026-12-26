@@ -560,6 +560,614 @@
       ],
       "pastaNome": "TJSP Escrevente 02/2026",
       "editalResumo": "EDITAL DE ABERTURA Nº 02/2026 — TJSP. Concurso público para Escrevente Técnico Judiciário, cadastro de reserva, ensino médio, jornada de 40 horas semanais, vencimentos de R$ 6.782,54 mais auxílios para alimentação, saúde e transporte. Inscrições de 28/10/2026 a 10/12/2026, taxa de R$ 81,00, pelo site da VUNESP. Prova objetiva e discursiva (redação) previstas para 14/03/2027, no período vespertino, duração máxima de 5 horas. Prova objetiva com 70 questões: Língua Portuguesa 16, Conhecimentos em Direito 30, Atualidades 4, Matemática 4, Informática 9 e Raciocínio Lógico 7. Português e Direito são eliminatórios, com mínimo de 50% em cada bloco; Conhecimentos Gerais é classificatório; nota final mínima de 5 pontos. Redação dissertativo-argumentativa eliminatória. Conteúdo programático no Anexo VIII do edital."
+    },
+    {
+      "id": "chqaopm-2026",
+      "titulo": "CHQAOPM 2026 — Curso de Habilitação ao Quadro Auxiliar de Oficiais PMESP",
+      "pastaNome": "CHQAOPM 2026",
+      "termos": [
+        "chqaopm",
+        "quadro auxiliar de oficiais",
+        "polícia militar",
+        "policia militar",
+        "pm esp",
+        "vunesp"
+      ],
+      "editalResumo": "EDITAL CHQAOPM/2026 — Concurso interno para o Curso de Habilitação ao Quadro Auxiliar de Oficiais da PMESP, 90 vagas, para Praças da ativa. Inscrições pelo site da VUNESP de 08/06/2026 a 24/06/2026, taxa R$ 126,79. Prova de Conhecimentos Gerais e Profissionais e Redação em 23/08/2026. Objetiva com 80 questões: 40 de Conhecimentos Gerais e 40 de Conhecimentos Profissionais. Gerais vale 0,50 por acerto; Profissionais vale 1,50. Mínimo de 22 acertos em cada bloco. Redação vale 20 pontos, mínimo 11. Requisitos: até 48 anos, apto sem restrições na Inspeção Anual de Saúde, comportamento pelo menos BOM e demais condições do edital. Ingresso: Praças com curso superior e mais de 15 anos de efetivo exercício, ou Subtenentes/1º Sargentos com CAS e ensino médio, conforme regras do edital. Análise de documentos, resultado final e apresentação para ingresso seguem o Anexo F.",
+      "materias": [
+        {
+          "titulo": "Quiridão — CHQAOPM 2026 — visão, requisitos e estratégia",
+          "texto": "AULA — CHQAOPM/2026\nConcurso interno para o Curso de Habilitação ao Quadro Auxiliar de Oficiais da PMESP, 90 vagas, para militares estaduais da ativa do Quadro de Praças. Concluído o curso, há transposição e incorporação ao Quadro de Oficiais Especialistas, conforme o edital e a Lei Estadual 18.442/2026. O curso funciona na Academia de Polícia Militar do Barro Branco.\nRequisitos de inscrição: até 48 anos; apto sem restrições em Inspeção Anual de Saúde médica e odontológica; comportamento pelo menos BOM; não estar licenciado para tratar de interesse particular; não estar condenado à suspensão do cargo/função durante o prazo; não estar cumprindo sentença condenatória.\nRequisitos de ingresso: Praças com diploma de curso superior e mais de 15 anos de efetivo exercício; ou Subtenentes e 1º Sargentos com CAS e ensino médio completo. Subtenente/1º Sargento com superior completo fica dispensado do CAS e do ensino médio se tiver mais de 15 anos de efetivo exercício.\nProva de Conhecimentos Gerais e Profissionais: 80 questões, 40 gerais nível ensino médio e 40 profissionais, duração de 4 horas. Gerais vale 0,50 por acerto; Profissionais vale 1,50 por acerto. Para aprovar, mínimo de 22 acertos em Gerais e 22 em Profissionais. Redação vale 20 pontos, mínimo 11, duração de 2 horas, só corrigida de quem aprovou na objetiva. Cronograma do edital: inscrições 08/06/2026 a 24/06/2026, provas 23/08/2026, análise de documentos a partir de 09/11/2026, resultado final em dezembro e apresentação para ingresso em 11/01/2027. Taxa de inscrição: R$ 126,79.\nEstratégia: Profissionais vale o triplo por questão, então Direito e legislação PM têm peso enorme. Mas Gerais também elimina se ficar abaixo de 22 acertos. Estude Profissionais como prioridade e mantenha Português, História, Matemática/Lógica e Informática acima do corte.",
+          "resumo": [
+            "90 vagas, concurso interno para Praças da ativa.",
+            "Prova: 80 questões, 40 Gerais e 40 Profissionais.",
+            "Gerais vale 0,50; Profissionais vale 1,50 por acerto.",
+            "Mínimo: 22 acertos em cada bloco.",
+            "Redação vale 20, mínimo 11.",
+            "Requisitos: até 48 anos, apto na IAS, comportamento BOM.",
+            "Ingresso: superior + 15 anos, ou Subtenente/1º Sgt com CAS + ensino médio."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Quantos acertos mínimos em cada bloco?",
+              "resposta": "22 em Gerais e 22 em Profissionais."
+            },
+            {
+              "pergunta": "Qual bloco vale mais por questão?",
+              "resposta": "Profissionais, 1,50 contra 0,50."
+            },
+            {
+              "pergunta": "Quantas vagas?",
+              "resposta": "90 vagas."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Para aprovar na objetiva do CHQAOPM, é preciso:",
+              "alternativas": [
+                "22 acertos em Gerais e 22 em Profissionais",
+                "Só média total",
+                "40 acertos em Profissionais",
+                "Apenas redação"
+              ],
+              "correta": 0,
+              "explicacao": "Há mínimo separado por bloco."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — História do Brasil — do Primeiro Reinado à redemocratização",
+          "texto": "AULA COMPLETA — HISTÓRIA DO BRASIL\nPrimeiro Reinado (1822-1831): D. Pedro I consolida a Independência, outorga a Constituição de 1824, que cria o Poder Moderador e voto censitário. A Confederação do Equador (1824), em Pernambuco, reage ao autoritarismo imperial. Crise econômica, Guerra da Cisplatina e oposição liberal levam à abdicação em 1831.\nRegência (1831-1840): período de instabilidade, com Feijó e reformas liberais, Ato Adicional de 1834 e rebeliões regenciais como Cabanagem, Sabinada, Balaiada e Farroupilha. A elite busca centralização e ordem; o Golpe da Maioridade coloca D. Pedro II no trono aos 14 anos.\nSegundo Reinado (1840-1889): café expande a economia; Tarifa Alves Branco protege indústria nascente; Lei Bill Aberdeen, pressão inglesa contra tráfico; Lei Eusébio de Queirós (1850) proíbe tráfico negreiro. Imigração europeia cresce. Parlamentarismo às avessas: imperador mantém poder pelo Moderador. Guerra do Paraguai (1864-1870) fortalece Exército e endivida o Estado. Crises: questão social abolicionista, questão religiosa com a Igreja e questão militar. Abolição em 1888 e Proclamação da República em 1889.\nPrimeira República (1889-1930): Constituição de 1891, federalismo e voto aberto. República da Espada: Deodoro e Floriano, Revolta da Armada e Revolução Federalista. República Oligárquica: política do café com leite, coronelismo, Prudente de Moraes, Campos Sales, Rodrigues Alves, Hermes, Wenceslau Brás, Epitácio, Artur Bernardes e Washington Luís. Tenentismo questiona oligarquias; Revolução de 1930 leva Vargas ao poder.\nEra Vargas (1930-1945): Governo Provisório, política cafeeira, Revolução Constitucionalista de 1932 em São Paulo, Constituição de 1934, AIB integralista e ANL comunista. Estado Novo (1937-1945): Plano Cohen como pretexto, DIP de propaganda/censura, indústrias de base, intervencionismo, CLT e entrada na Segunda Guerra ao lado dos Aliados.\nRepública Populista (1945-1964): Constituição de 1946, Dutra, retorno de Vargas e Petrobrás, JK e Plano de Metas/Brasília, Jânio Quadros e renúncia, João Goulart e reformas de base. Crise política abre caminho ao golpe de 1964.\nRegime Militar (1964-1985): Castelo Branco, Costa e Silva e AI-5, Médici e repressão/milagre econômico, Geisel e abertura lenta, Figueiredo, anistia e redemocratização. Tancredo é eleito indiretamente em 1985, mas morre; Sarney assume.\nTransição e Nova República: Sarney, Plano Cruzado, Constituição Cidadã de 1988, Collor e impeachment, Itamar e Plano Real, FHC e estabilização/privatizações, Lula e políticas sociais/crescimento, Dilma e crise/impeachment, Temer e reformas, Bolsonaro e polarização/pandemia. Entre 1950 e 1980, urbanização, industrialização, crescimento populacional e desigualdade marcam o país.",
+          "resumo": [
+            "1824: Constituição com Poder Moderador.",
+            "Regência: rebeliões e Ato Adicional.",
+            "Segundo Reinado: café, fim do tráfico, Guerra do Paraguai.",
+            "1888 Abolição; 1889 República.",
+            "1932 Revolução Constitucionalista; 1937 Estado Novo.",
+            "1946 Constituição; JK Brasília; 1964 golpe.",
+            "1988 Constituição Cidadã."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Qual lei proibiu o tráfico negreiro em 1850?",
+              "resposta": "Lei Eusébio de Queirós."
+            },
+            {
+              "pergunta": "O que foi o AI-5?",
+              "resposta": "Ato que endureceu o regime militar em 1968."
+            },
+            {
+              "pergunta": "Qual Constituição é chamada de Cidadã?",
+              "resposta": "A de 1988."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "A Revolução Constitucionalista de 1932 ocorreu principalmente em:",
+              "alternativas": [
+                "São Paulo",
+                "Bahia",
+                "Pará",
+                "Rio Grande do Sul"
+              ],
+              "correta": 0,
+              "explicacao": "São Paulo reagiu ao Governo Provisório de Vargas."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — História da Polícia Militar de São Paulo",
+          "texto": "AULA COMPLETA — HISTÓRIA DA PMESP\nA Polícia Militar paulista tem origem em 15 de dezembro de 1831, com a criação do Corpo de Guardas Municipais Permanentes, ligado à defesa da ordem e das instituições. Ao longo do Império e da República, a força paulista participou de campanhas e conflitos que formaram sua identidade: Guerra dos Farrapos, Campo das Palmas, Revolução Liberal de Sorocaba, Guerra do Paraguai e Retirada de Laguna, Revolta da Armada, Revolução Federalista, Questão dos Protocolos, Canudos, Revolta do Marinheiro João Cândido, Greve Operária de 1917, 18 do Forte de Copacabana, Sedição de Mato Grosso, Revolução de São Paulo e Campanha do Sul, Campanhas do Nordeste e Goiás, Revolução de 1930, Revolução Constitucionalista de 1932, movimentos extremistas, Segunda Guerra Mundial, Revolução de Março de 1964 e atuação na pandemia de COVID-19.\nA Revolta da Vacina (1904) mostra tensões entre saúde pública, autoritarismo e resistência popular no Rio de Janeiro, tema de contexto nacional. Símbolos da PM: Canção da PM, Brasão de Armas e Símbolo da PM, que expressam tradição, valores e identidade institucional.\nA Guarda Civil de São Paulo foi criada para policiamento urbano civil e existiu até a unificação com a Força Pública, formando a Polícia Militar moderna. A Missão Francesa, no início do século XX, influenciou instrução, disciplina, organização e ensino da Força Pública, aproximando-a de modelo militar europeu.\nA Campanha do Vale do Paraíba e o martírio do Tenente Alberto Mendes Júnior (1970) são marcos de sacrifício e memória institucional. Para prova, relacione cada fato ao período: Regencial, Império, República Velha, Era Vargas, democracia pós-Vargas, ditadura civil-militar e redemocratização. A banca costuma cobrar datas, nomes e significado institucional, não só memorização solta.",
+          "resumo": [
+            "Fundação: 15/12/1831.",
+            "Guardas Municipais Permanentes são a origem.",
+            "Missão Francesa influenciou ensino e organização.",
+            "Guarda Civil foi unificada à Força Pública.",
+            "Símbolos: Canção, Brasão e Símbolo da PM.",
+            "Tenente Alberto Mendes Júnior: Vale do Paraíba, 1970."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Data de fundação da PMESP?",
+              "resposta": "15 de dezembro de 1831."
+            },
+            {
+              "pergunta": "Missão Francesa influenciou o quê?",
+              "resposta": "Ensino, instrução e organização da Força Pública."
+            },
+            {
+              "pergunta": "Quais são os símbolos citados?",
+              "resposta": "Canção, Brasão de Armas e Símbolo da PM."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "A origem da PMESP remonta a:",
+              "alternativas": [
+                "1831, Guardas Municipais Permanentes",
+                "1889, Proclamação da República",
+                "1932, Revolução Constitucionalista",
+                "1964, Regime Militar"
+              ],
+              "correta": 0,
+              "explicacao": "A data histórica é 15/12/1831."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Língua Portuguesa e Literatura — CHQAOPM",
+          "texto": "AULA — LÍNGUA PORTUGUESA\n\n1. Interpretação de texto\nInformação literal é aquilo que está escrito no texto. Inferência é uma conclusão que o texto permite tirar, mesmo sem estar escrita com as mesmas palavras. Exemplo: “João chegou encharcado e fechou o guarda-chuva.” Literal: João chegou encharcado. Inferência: provavelmente estava chovendo. Em prova, alternativa errada costuma exagerar, trocar uma palavra ou afirmar algo que o texto não garante.\n\n2. Coesão\nCoesão é a ligação entre as ideias. Pronomes e conjunções fazem essa ligação. Exemplo: “Maria estudou muito. Por isso, foi aprovada.” A expressão “por isso” mostra consequência. “Embora estivesse cansado, continuou” mostra concessão, isto é, uma ideia contrária que não impede a outra.\n\n3. Classes de palavras\nSubstantivo nomeia: casa, justiça. Adjetivo caracteriza: casa grande. Artigo acompanha: o, a, um, uma. Pronome substitui ou acompanha: ele, meu, este. Verbo indica ação, estado ou fenômeno: estudar, estar, chover. Advérbio modifica verbo, adjetivo ou outro advérbio: estudou muito. Preposição liga termos: de, em, para, com. Conjunção liga orações ou termos: e, mas, porque, embora.\n\n4. Concordância verbal\nO verbo concorda com o sujeito. Exemplo certo: “Os servidores chegaram cedo.” Exemplo errado: “Os servidores chegou cedo.” Atenção ao sujeito depois do verbo: “Chegaram os servidores.” Também cuidado com expressões como “a maioria dos candidatos estudou” e “a maioria dos candidatos estudaram”, ambas aceitas conforme o destaque dado.\n\n5. Concordância nominal\nArtigo, adjetivo e pronome concordam com o substantivo. Exemplo: “As novas normas foram publicadas.” Não se diz “as novas norma foi publicada”.\n\n6. Regência verbal\nRegência é a relação entre o verbo e o complemento que ele exige, com ou sem preposição. Alguns verbos pedem preposição; outros, não.\n\nVerbo assistir: no sentido de ver/presenciar, pede “a”: “Assisti à audiência.” No sentido de ajudar, não pede preposição: “O médico assistiu o paciente.”\nVerbo visar: no sentido de pretender, pede “a”: “Ele visa ao cargo.” No sentido de mirar/apontar, não: “Visou o alvo.”\nVerbo preferir: prefere-se uma coisa “a” outra, sem “do que” e sem “mais”: “Prefiro estudar de manhã a estudar à noite.” Errado: “Prefiro mais estudar de manhã do que à noite.”\nVerbo obedecer pede “a”: “Obedeceu à ordem.” Verbo responder pede “a” para aquilo a que se responde: “Respondeu à pergunta.”\nVerbo chegar e ir pedem “a” para destino: “Chegou ao fórum”, “Foi à escola.” Na norma culta, não se diz “chegou no fórum” nesse sentido.\nVerbo lembrar: “Lembrei o nome” ou “Lembrei-me do nome.” Verbo esquecer: “Esqueci o nome” ou “Esqueci-me do nome.” Com pronome, usa-se preposição “de”.\n\n7. Regência nominal\nNomes também podem pedir preposição. Exemplos: “favorável a”, “contrário a”, “capaz de”, “ansioso por”, “respeito a”, “obediência a”, “preferência por”. Frase: “Ele é favorável à mudança e capaz de executá-la.”\n\n8. Colocação pronominal\nPróclise é pronome antes do verbo: “Não me disseram.” Ênclise é depois: “Disseram-me.” Mesóclise é no meio, em futuro sem atrativo: “Dir-me-ão.” Palavras negativas, pronomes relativos e conjunções subordinativas atraem o pronome para antes: “que me chamou”, “quando se levantou”, “ninguém o viu”.\n\n9. Crase\nCrase é o encontro da preposição “a” com o artigo feminino “a” ou “as”. Exemplo: “Fui à escola” = fui a + a escola. “Refiro-me às normas.” Não há crase antes de palavra masculina: “Fui a pé.” Não há crase antes de verbo: “Começou a estudar.” Antes de nome de cidade sem artigo, em geral não há: “Fui a Campinas.” Se a cidade admite artigo, pode haver: “Fui à Bahia” no uso consagrado de nomes que levam artigo.\n\n10. Pontuação\nVírgula separa termos e orações, mas não separa sujeito de verbo nem verbo de complemento sem motivo. Errado: “Os candidatos, estudaram muito.” Certo: “Os candidatos estudaram muito.” Vírgulas isolam explicação: “O escrevente, servidor do Tribunal, organiza os autos.” Ponto e vírgula separa partes maiores; dois-pontos introduzem explicação, enumeração ou fala.\n\nLITERATURA E TEMAS ESPECÍFICOS DO CHQAOPM\nVariedade culta é a norma formal usada em documentos e prova; coloquial é fala cotidiana; regionalismo é marca de região. Fonologia estuda sons; ortografia, escrita correta; acentuação segue regras de oxítonas, paroxítonas, proparoxítonas, hiatos e ditongos. Formação de palavras: derivação prefixal, sufixal, parassintética, regressiva, imprópria; composição por justaposição e aglutinação. Sintaxe: sujeito e predicado são termos essenciais; objeto direto/indireto e complemento nominal são integrantes; adjunto adnominal/adverbial e aposto são acessórios. Coordenação liga orações independentes; subordinação faz uma depender da outra. Que pode ser pronome relativo, conjunção integrante, causal, comparativa etc.; se pode ser conjunção condicional, integrante, pronome reflexivo ou partícula apassivadora. Figuras: metáfora, comparação, hipérbole, ironia, eufemismo, personificação. Vícios: pleonasmo vicioso, cacofonia, ambiguidade, barbarismo.\nObras: Camões, Os Lusíadas, Inês de Castro e Velho do Restelo; Alencar, Iracema, romantismo indianista; Álvares de Azevedo, Lira dos Vinte Anos, ultrarromantismo; Eça, A Ilustre Casa de Ramires, realismo português; Machado, Quincas Borba, realismo e Humanitismo; Mário de Andrade, Macunaíma, modernismo; Drummond, Claro Enigma, poesia reflexiva; Graciliano, Vidas Secas, seca e desumanização; Guimarães Rosa, Primeiras Estórias, linguagem e sertão; Clarice, A Hora da Estrela, Macabéa e existência.",
+          "resumo": [
+            "Interpretação: literal é o que está escrito; inferência é conclusão sustentada pelo texto.",
+            "Ponto de vista do autor aparece em escolhas de palavras e argumentos.",
+            "Coesão liga ideias por pronomes, conjunções e retomadas.",
+            "Significação depende do contexto; sinônimo perfeito quase não existe.",
+            "Classes de palavras caem pelo emprego e sentido, não só pelo nome.",
+            "Concordância: verbo concorda com sujeito; adjetivo/artigo com substantivo.",
+            "Regência: verbo e nome pedem preposição certa.",
+            "Crase é a + a, quando há preposição e artigo feminino.",
+            "Pontuação muda sentido: vírgula separa, explica e isola termos."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Qual a diferença entre informação literal e inferência?",
+              "resposta": "Literal está escrita; inferência é conclusão a partir do texto."
+            },
+            {
+              "pergunta": "Crase acontece quando?",
+              "resposta": "Preposição a encontra artigo feminino a."
+            },
+            {
+              "pergunta": "Em interpretação, alternativa errada comum faz o quê?",
+              "resposta": "Extrapola, reduz ou troca a ideia do texto."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Assinale a frase com crase correta:",
+              "alternativas": [
+                "Fui a praia ontem",
+                "Fui à praia ontem",
+                "Fui á praia ontem",
+                "Fui a à praia ontem"
+              ],
+              "correta": 1,
+              "explicacao": "Ir a + a praia = à praia."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Matemática e Raciocínio Lógico — CHQAOPM",
+          "texto": "AULA — MATEMÁTICA\n\nPorcentagem é parte de 100. Para calcular 15% de 200: 200 × 15 ÷ 100 = 30. Aumento de 10% multiplica por 1,10. Desconto de 10% multiplica por 0,90. Exemplo: produto de R$ 80 com desconto de 25% custa 80 × 0,75 = R$ 60.\n\nRazão é comparação por divisão. Se há 12 homens e 8 mulheres, a razão homens/mulheres é 12/8 = 3/2. Proporção é igualdade entre razões.\n\nRegra de três direta: grandezas aumentam juntas. Se 5 cadernos custam R$ 40, 8 custam x. x = 8 × 40 ÷ 5 = 64. Regra de três inversa: uma aumenta e a outra diminui. Se 4 trabalhadores fazem serviço em 6 dias, 8 trabalhadores fazem em 3 dias, mantido o ritmo.\n\nMédia simples soma e divide pela quantidade. Notas 6, 8 e 10: média 8. Média ponderada considera pesos. Nota 6 peso 1 e nota 9 peso 2: (6×1 + 9×2) ÷ 3 = 8.\n\nJuros simples: J = C × i × t. Capital R$ 1.000, taxa 2% ao mês, 5 meses: J = 1000 × 0,02 × 5 = R$ 100. Montante = R$ 1.100.\n\nEquação do 1º grau: isole o x. 3x + 5 = 20; 3x = 15; x = 5. Sistema: x + y = 10 e x − y = 2; somando, 2x = 12, x = 6, y = 4.\n\nMMC é o menor múltiplo comum; MDC é o maior divisor comum. MMC de 6 e 8 é 24. MDC de 12 e 18 é 6.\n\nGeometria: perímetro soma lados. Área do retângulo é base × altura. Área do triângulo é base × altura ÷ 2. Volume do paralelepípedo é comprimento × largura × altura. Pitágoras: hipotenusa² = cateto² + cateto². Se catetos são 3 e 4, hipotenusa é 5.\n\nMedidas: 1 km = 1000 m; 1 m = 100 cm; 1 litro = 1000 ml; 1 kg = 1000 g. Converta antes de calcular para não misturar unidades.\n\nTEMAS ESPECÍFICOS\nConjuntos: união junta elementos; interseção é o comum; diferença retira elementos. Inequação muda o sinal ao multiplicar/dividir por número negativo. Polinômio soma termos semelhantes. Geometria: ângulos complementares somam 90 graus; suplementares, 180. Triângulos congruentes têm lados/ângulos correspondentes iguais. Circunferência é a linha; círculo é a área. Estatística: média, mediana é valor central, moda é mais frequente. PA soma constante: termo geral a_n = a_1 + (n-1)r. PG multiplica constante: a_n = a_1 × q^(n-1). Análise combinatória: princípio multiplicativo; permutação ordena tudo; arranjo ordena parte; combinação não importa ordem. Probabilidade = casos favoráveis ÷ casos possíveis. Leis de Morgan: negação de P e Q é não P ou não Q; negação de P ou Q é não P e não Q.",
+          "resumo": [
+            "Porcentagem: valor × percentual ÷ 100.",
+            "Razão compara duas grandezas por divisão.",
+            "Regra de três direta: aumentou um, aumenta o outro.",
+            "Regra de três inversa: aumentou um, diminui o outro.",
+            "Média ponderada considera pesos diferentes.",
+            "Juros simples: J = C × i × t.",
+            "Equação do 1º grau isola a incógnita.",
+            "Pitágoras: a² = b² + c².",
+            "Perímetro soma lados; área mede superfície; volume mede espaço.",
+            "Converter medidas antes de calcular."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Fórmula dos juros simples?",
+              "resposta": "J = C × i × t."
+            },
+            {
+              "pergunta": "Média ponderada divide por quê?",
+              "resposta": "Pela soma dos pesos."
+            },
+            {
+              "pergunta": "Teorema de Pitágoras?",
+              "resposta": "Hipotenusa ao quadrado = soma dos quadrados dos catetos."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "15% de 200 é:",
+              "alternativas": [
+                "15",
+                "20",
+                "30",
+                "45"
+              ],
+              "correta": 2,
+              "explicacao": "200 × 15 ÷ 100 = 30."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Informática — CHQAOPM",
+          "texto": "AULA — INFORMÁTICA\n\nWindows organiza arquivos em pastas. Arquivo é documento, foto, planilha ou programa. Pasta guarda arquivos e outras pastas. Atalho é caminho rápido para abrir item sem duplicar o original. Área de trabalho é a tela inicial. Área de transferência guarda temporariamente o que foi copiado ou recortado.\n\nAtalhos importantes: Ctrl+C copia, Ctrl+X recorta, Ctrl+V cola, Ctrl+Z desfaz, Ctrl+Y refaz em muitos programas, Ctrl+S salva, Ctrl+P imprime, Ctrl+A seleciona tudo, Ctrl+F busca.\n\nWord é editor de textos. Formatação muda fonte, tamanho, negrito, itálico, alinhamento e espaçamento. Cabeçalho fica no topo das páginas; rodapé, embaixo. Tabela organiza linhas e colunas. Quebra de página força início em nova página. Numeração de páginas pode ficar no cabeçalho ou rodapé. Marcadores criam listas com símbolos; numeração cria listas ordenadas.\n\nExcel é planilha. Célula é encontro de linha e coluna, como B3. Fórmula começa com igual: =A1+A2. Função SOMA adiciona intervalo: =SOMA(A1:A5). MÉDIA calcula média. SE testa condição: =SE(A1>=7;\"Aprovado\";\"Reprovado\"). Gráfico transforma números em imagem para comparar. Classificar ordena dados; filtrar mostra só o que interessa.\n\nE-mail: enviar, responder, encaminhar, anexar arquivo, usar cópia e cópia oculta. URL é endereço de recurso na internet, como site ou página. Link é ligação clicável. Busca usa palavras-chave; aspas procuram expressão exata em muitos buscadores.\n\nTeams reúne chat, chamadas de áudio e vídeo, grupos, reuniões, gravação e trabalho com Word, Excel, PowerPoint, SharePoint e OneNote. OneDrive guarda arquivos na nuvem e permite compartilhar com permissão de leitura ou edição.\n\nPOWERPOINT E GOOGLE WORKSPACE\nPowerPoint cria apresentações em slides. Slide mestre padroniza layout; transição é efeito entre slides; animação é efeito em objeto dentro do slide. Botão de ação cria link para outro slide, arquivo ou página. Cabeçalho e rodapé podem mostrar data, número do slide e texto. Google Workspace: Gmail e-mail, Agenda compromissos, Meet videoconferência, Chat mensagens, Drive arquivos na nuvem, Documentos texto, Planilhas cálculos, Apresentações slides, Formulários coleta de respostas. Teams reúne chat, chamadas, reuniões e arquivos.",
+          "resumo": [
+            "Windows: arquivos, pastas, atalhos, área de trabalho e transferência.",
+            "Ctrl+C copia, Ctrl+V cola, Ctrl+X recorta, Ctrl+Z desfaz, Ctrl+S salva.",
+            "Word formata texto, tabelas, cabeçalho, rodapé e numeração.",
+            "Excel trabalha com células, fórmulas, funções e gráficos.",
+            "Fórmula no Excel começa com sinal de igual.",
+            "SOMA adiciona; MÉDIA calcula média; SE testa condição.",
+            "E-mail: enviar, anexar, responder, encaminhar e organizar.",
+            "URL é endereço de recurso na internet.",
+            "Teams reúne chat, chamadas, grupos, reuniões e gravação.",
+            "OneDrive armazena e compartilha arquivos na nuvem."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Ctrl+Z faz o quê?",
+              "resposta": "Desfaz a última ação."
+            },
+            {
+              "pergunta": "Fórmula no Excel começa com qual sinal?",
+              "resposta": "Sinal de igual."
+            },
+            {
+              "pergunta": "OneDrive serve para quê?",
+              "resposta": "Armazenar e compartilhar arquivos na nuvem."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "No Excel, =SOMA(A1:A3) faz:",
+              "alternativas": [
+                "Soma A1, A2 e A3",
+                "Divide A1 por A3",
+                "Apaga A1:A3",
+                "Ordena A1:A3"
+              ],
+              "correta": 0,
+              "explicacao": "SOMA adiciona o intervalo."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Atualidades e Segurança e Ordem Pública",
+          "texto": "AULA — ATUALIDADES E SEGURANÇA PÚBLICA\nO edital cobra atualidades e Segurança e Ordem Pública a partir de 01/01/2025. Estude fatos com causa, consequência e relação com policiamento: crime organizado, tecnologia no policiamento, câmeras corporais, inteligência policial, violência doméstica, trânsito, drogas, armas, desastres, grandes eventos, eleições, economia e políticas públicas.\nMétodo de estudo: para cada notícia, responda o que aconteceu, quem são os atores, qual lei ou órgão está envolvido, qual impacto para a PMESP e qual argumento pode cair em redação. Exemplo: uso de câmeras operacionais portáteis envolve transparência, prova, proteção do policial e do cidadão, privacidade e custo. Crime organizado envolve financiamento, lavagem de dinheiro, corrupção, território e inteligência. Violência doméstica envolve prevenção, medida protetiva, atendimento humanizado e rede de proteção.\nNão decore manchete isolada. A VUNESP cobra compreensão do fato e relação com segurança pública, direitos humanos e atuação estatal.",
+          "resumo": [
+            "Atualidades desde 01/01/2025.",
+            "Relacionar fato com segurança e ordem pública.",
+            "Câmeras: transparência, prova e privacidade.",
+            "Crime organizado: inteligência e financiamento.",
+            "Violência doméstica: prevenção e proteção."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Atualidades cobra fatos desde quando?",
+              "resposta": "1º de janeiro de 2025."
+            },
+            {
+              "pergunta": "Como estudar atualidades?",
+              "resposta": "Causa, consequência, atores e impacto na segurança pública."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Em atualidades, o melhor estudo é:",
+              "alternativas": [
+                "Decorar manchete",
+                "Entender causa, consequência e impacto",
+                "Ignorar segurança pública",
+                "Só ler esporte"
+              ],
+              "correta": 1,
+              "explicacao": "A banca cobra compreensão e relação com o tema."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Constitucional — CHQAOPM",
+          "texto": "AULA — DIREITO CONSTITUCIONAL\n\nO artigo 5º traz direitos e deveres individuais e coletivos. Todos são iguais perante a lei. Ninguém é obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei. A casa é asilo inviolável: ninguém nela penetra sem consentimento do morador, salvo flagrante delito, desastre, socorro ou, durante o dia, determinação judicial.\n\nDevido processo legal significa que ninguém perde liberdade ou bens sem processo regular. Contraditório e ampla defesa garantem que a pessoa saiba da acusação e possa se defender. Juiz natural impede tribunal de exceção. Prova obtida por meio ilícito é inadmissível. Exemplo: gravação obtida com invasão ilegal pode ser excluída.\n\nDireitos sociais incluem educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados.\n\nNacionalidade: brasileiro nato é quem nasce no Brasil ou se enquadra nas hipóteses constitucionais; naturalizado adquire nacionalidade depois. Alguns cargos são privativos de brasileiros natos.\n\nAdministração Pública obedece a legalidade, impessoalidade, moralidade, publicidade e eficiência. Legalidade: servidor só faz o que a lei autoriza. Impessoalidade: não favorecer pessoa determinada. Moralidade: agir com honestidade e boa-fé. Publicidade: atos devem ser transparentes, salvo sigilo legal. Eficiência: buscar bom resultado com uso adequado de recursos.\n\nCargo público efetivo exige concurso público de provas ou provas e títulos. Nomeação para cargo em comissão é exceção prevista em lei. O artigo 92 lista órgãos do Poder Judiciário, como Supremo Tribunal Federal, Superior Tribunal de Justiça, Tribunais Regionais Federais, Tribunais do Trabalho, Eleitorais, Militares, dos Estados e do Distrito Federal.\n\nAPROFUNDAMENTO PARA ESTUDAR SEM SAIR DO APP\nTítulo II, Capítulo I: direitos individuais e coletivos, artigo 5º. Capítulo II: direitos sociais, artigos 6º a 11, incluindo trabalho, greve, sindicato e participação. Capítulo III: nacionalidade, artigos 12 e 13. Título III, Capítulo VII, Seções I e II: Administração Pública, artigos 37 a 43, incluindo servidores, estabilidade, aposentadoria e regimes. Artigo 92: órgãos do Poder Judiciário.\nExemplos: liberdade de expressão não protege incitação ao crime; sigilo de correspondência tem exceções legais e judiciais; direito de greve do servidor depende de lei específica e continuidade de serviços essenciais; estabilidade não impede demissão por processo administrativo com defesa; teto remuneratório limita vencimentos no serviço público.\n\nTEMAS ESPECÍFICOS CHQAOPM\nPrincípios fundamentais: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e livre iniciativa, pluralismo político. República, federação, Estado Democrático de Direito, separação dos Poderes. Relações internacionais: independência nacional, prevalência dos direitos humanos, autodeterminação, não intervenção, igualdade entre Estados, defesa da paz, solução pacífica, repúdio ao terrorismo/racismo, cooperação e asilo político. Militares estaduais: artigo 42 e 142 tratam de regime, hierarquia, disciplina e Forças Armadas; PM e Bombeiros são forças auxiliares e reserva do Exército, subordinados aos governadores. Justiça Militar estadual julga crimes militares definidos em lei, ressalvada competência do júri quando vítima civil em crime doloso contra a vida. Segurança pública, artigo 144: polícia federal, rodoviária federal, ferroviária federal, civis, militares, bombeiros militares e polícias penais; PM cabe polícia ostensiva e preservação da ordem pública. Constituição SP: fundamentos, Justiça Militar estadual, Administração Pública, servidores militares e segurança pública estadual.",
+          "resumo": [
+            "Artigo 5º: direitos individuais e coletivos.",
+            "Ninguém é obrigado a fazer ou deixar de fazer senão em virtude de lei.",
+            "Casa é asilo inviolável, com exceções constitucionais.",
+            "Devido processo, contraditório e ampla defesa são garantias centrais.",
+            "Prova ilícita é inadmissível no processo.",
+            "Direitos sociais estão principalmente no artigo 6º.",
+            "Administração Pública: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+            "Investidura em cargo público depende de concurso, salvo comissão legal.",
+            "Artigo 92 lista órgãos do Poder Judiciário."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Quais são os princípios do artigo 37?",
+              "resposta": "Legalidade, impessoalidade, moralidade, publicidade e eficiência."
+            },
+            {
+              "pergunta": "Prova obtida por meio ilícito pode ser usada?",
+              "resposta": "Não, é inadmissível."
+            },
+            {
+              "pergunta": "Cargo efetivo exige o quê?",
+              "resposta": "Aprovação prévia em concurso público."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "O princípio LIMPE significa:",
+              "alternativas": [
+                "Legalidade, impessoalidade, moralidade, publicidade e eficiência",
+                "Liberdade e igualdade apenas",
+                "Lei, imposto e processo",
+                "Legalidade e mérito somente"
+              ],
+              "correta": 0,
+              "explicacao": "São os princípios expressos da Administração Pública."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Penal e Processual Penal — CHQAOPM",
+          "texto": "AULA COMPLETA — PENAL E PROCESSO PENAL COMUM\nAplicação da lei penal: não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Lei penal não retroage, salvo para beneficiar o réu. Tempo do crime é o da ação/omissão; lugar é onde ocorreu ação/omissão ou resultado. Crime doloso: quis resultado ou assumiu risco. Culposo: imprudência, negligência ou imperícia. Tentativa: inicia execução e não consuma por circunstâncias alheias à vontade. Desistência voluntária e arrependimento eficaz respondem pelos atos já praticados. Legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito excluem ilicitude quando dentro dos limites. Imputabilidade: menor de 18 é inimputável penalmente; doença mental pode excluir ou reduzir conforme capacidade. Concurso de pessoas: quem concorre responde na medida da culpabilidade.\nPenas: privativas de liberdade, restritivas de direitos e multa. Regime fechado, semiaberto e aberto conforme pena e condições. Suspensão condicional da pena, livramento condicional, efeitos da condenação e reabilitação. Ação penal pública incondicionada é regra; condicionada depende de representação; privada depende de queixa. Extinção da punibilidade: morte, anistia, graça, indulto, prescrição, decadência, perempção, renúncia, perdão, retratação e reparação em hipóteses legais.\nCrimes contra a pessoa: homicídio, induzimento ao suicídio, infanticídio, aborto, lesão corporal, perigo, omissão de socorro, maus-tratos, calúnia, difamação, injúria, constrangimento ilegal, ameaça, sequestro/cárcere, violação de domicílio e sigilo. Patrimônio: furto, roubo, extorsão, dano, apropriação indébita, estelionato, receptação. Dignidade sexual: estupro, violação sexual mediante fraude, assédio, estupro de vulnerável, corrupção de menores, exploração sexual. Administração Pública: peculato, concussão, corrupção, prevaricação, resistência, desobediência, desacato, tráfico de influência. Estado Democrático de Direito: abolição violenta, golpe de Estado, interrupção de processo eleitoral, violência política.\nProcesso Penal: inquérito policial apura autoria e materialidade, é inquisitivo e dispensável se já houver elementos. Ação penal começa com denúncia do Ministério Público ou queixa. Prova deve ser lícita; prova ilícita é inadmissível. Prisão em flagrante ocorre durante ou logo após crime; preventiva exige requisitos e fundamentos; temporária tem hipóteses e prazo legal; liberdade provisória pode ter medidas cautelares. Juizados Especiais tratam infrações de menor potencial ofensivo, com composição, transação e suspensão condicional do processo.",
+          "resumo": [
+            "Legalidade e irretroatividade benéfica.",
+            "Dolo, culpa, tentativa e excludentes.",
+            "Penas, ação penal e extinção da punibilidade.",
+            "Crimes contra pessoa, patrimônio, dignidade sexual e Administração.",
+            "Inquérito, prova lícita, prisões e Juizados."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Lei penal retroage quando?",
+              "resposta": "Para beneficiar o réu."
+            },
+            {
+              "pergunta": "Prova ilícita pode ser usada?",
+              "resposta": "Não."
+            },
+            {
+              "pergunta": "Inquérito policial é obrigatório?",
+              "resposta": "Não, se já houver elementos para denúncia."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Legítima defesa, dentro dos limites, é:",
+              "alternativas": [
+                "Excludente de ilicitude",
+                "Crime culposo",
+                "Pena restritiva",
+                "Ação penal privada"
+              ],
+              "correta": 0,
+              "explicacao": "Afasta a ilicitude da conduta."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Penal Militar e Processual Penal Militar",
+          "texto": "AULA COMPLETA — DIREITO MILITAR\nCrime militar é definido pelo Código Penal Militar e pela Constituição. Crime propriamente militar só pode ser praticado por militar e atinge dever militar, como deserção, insubordinação, violência contra superior, desrespeito a superior, abandono de posto. Crime impropriamente militar também existe na lei comum, mas vira militar pelas circunstâncias, como furto, roubo, lesão ou homicídio praticado por militar em serviço, em lugar sujeito à administração militar ou contra militar em função.\nAplicação da lei penal militar considera tempo de paz e guerra, lugar, pessoa e função. Hierarquia e disciplina são bases da instituição. Ordem ilegal não deve ser cumprida quando manifestamente criminosa; obediência hierárquica não protege crime evidente. Estado de necessidade, legítima defesa, estrito cumprimento do dever e exercício regular de direito também importam, com leitura militar.\nCrimes contra autoridade/disciplina: motim, revolta, conspiração, violência contra superior, desrespeito, insubordinação, resistência mediante ameaça/violência, fuga de preso, evasão. Crimes contra serviço/dever: abandono de posto, dormir em serviço, embriaguez em serviço, deserção, falta de apresentação, descumprimento de missão, inobservância de lei/regulamento/instrução.\nLeis especiais citadas: abuso de autoridade, armas, ECA, crimes hediondos, drogas, idoso, lavagem de dinheiro, meio ambiente, organizações criminosas, racismo, tortura, trânsito e violência doméstica. Para prova, saiba objeto de cada lei e conduta principal.\nProcesso Penal Militar: Polícia Judiciária Militar apura crimes militares; Inquérito Policial Militar reúne provas e indícios. Ação penal militar é promovida pelo Ministério Público Militar/estadual conforme competência. Medidas cautelares incluem prisão em flagrante, preventiva, temporária quando aplicável, liberdade provisória, menagem, audiência de custódia, busca e apreensão e medidas assecuratórias. Provas, prazos, nulidades e comunicação dos atos seguem o CPPM e, subsidiariamente, normas compatíveis. Deserção tem rotina própria na PMESP.",
+          "resumo": [
+            "Propriamente militar só militar pratica.",
+            "Impropriamente militar vira militar pela circunstância.",
+            "Hierarquia e disciplina são bases.",
+            "IPM apura crime militar.",
+            "Deserção, abandono de posto e insubordinação são clássicos."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Deserção é crime propriamente ou impropriamente militar?",
+              "resposta": "Propriamente militar."
+            },
+            {
+              "pergunta": "IPM serve para quê?",
+              "resposta": "Apurar autoria e materialidade de crime militar."
+            },
+            {
+              "pergunta": "Ordem manifestamente criminosa deve ser cumprida?",
+              "resposta": "Não."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Furto praticado por militar em serviço, em regra, pode ser:",
+              "alternativas": [
+                "Crime impropriamente militar",
+                "Só infração disciplinar sempre",
+                "Crime impossível",
+                "Ato administrativo"
+              ],
+              "correta": 0,
+              "explicacao": "A circunstância militar atrai o CPM."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Direito Administrativo — CHQAOPM",
+          "texto": "AULA COMPLETA — DIREITO ADMINISTRATIVO\nRegime jurídico-administrativo é o conjunto de regras da Administração, com supremacia do interesse público e indisponibilidade do interesse público. Interesse público primário é o bem da coletividade; secundário é interesse do aparelho estatal, que não pode atropelar direitos.\nPrincípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência. Outros: razoabilidade, proporcionalidade, motivação, finalidade, segurança jurídica, autotutela e continuidade do serviço público.\nOrganização: Administração direta é União, Estados, Municípios e órgãos internos. Indireta inclui autarquias, fundações públicas, empresas públicas e sociedades de economia mista. Agência reguladora fiscaliza setor; agência executiva busca eficiência por contrato de gestão; consórcio público reúne entes federativos.\nAto administrativo tem competência, finalidade, forma, motivo e objeto. Atributos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade. Ato vinculado não deixa escolha; discricionário permite margem legal de conveniência e oportunidade, sem fugir da lei. Anulação corrige ilegalidade; revogação retira ato válido por conveniência; cassação pune descumprimento de condição.\nPoderes: regulamentar detalha lei; hierárquico organiza e fiscaliza subordinados; disciplinar pune infrações; poder de polícia limita direitos para proteger ordem, segurança, saúde e meio ambiente. Exemplo: interditar local de risco, fiscalizar trânsito, apreender arma irregular.\nAgentes públicos: políticos, servidores estatutários, empregados públicos, temporários e particulares em colaboração. Cargo é lugar na estrutura; emprego é vínculo celetista; função é atribuição. Provimento, vacância, remuneração, acumulação, estabilidade e estágio probatório seguem Constituição e leis. Responsabilidade pode ser civil, penal e administrativa.\nLicitação busca proposta vantajosa com igualdade e transparência. Dispensa e inexigibilidade são exceções legais à licitação. Contratos administrativos têm cláusulas exorbitantes, fiscalização e sanções. Bens públicos podem ser de uso comum, uso especial e dominicais. Intervenção na propriedade inclui limitação administrativa, servidão, requisição, tombamento e desapropriação com indenização em regra. Processo administrativo exige contraditório, ampla defesa, motivação e recurso.",
+          "resumo": [
+            "Supremacia e indisponibilidade do interesse público.",
+            "LIMPE e outros princípios.",
+            "Ato administrativo: competência, finalidade, forma, motivo, objeto.",
+            "Poder de polícia limita direitos para proteger a coletividade.",
+            "Licitação, bens públicos e processo administrativo."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Ato vinculado deixa escolha?",
+              "resposta": "Não, a lei determina a conduta."
+            },
+            {
+              "pergunta": "Anulação corrige o quê?",
+              "resposta": "Ilegalidade."
+            },
+            {
+              "pergunta": "Poder de polícia serve para quê?",
+              "resposta": "Limitar direitos em favor da ordem, segurança e bem-estar."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Revogação de ato administrativo ocorre por:",
+              "alternativas": [
+                "Conveniência e oportunidade",
+                "Ilegalidade sempre",
+                "Crime",
+                "Falta de competência sempre"
+              ],
+              "correta": 0,
+              "explicacao": "Ato válido pode ser revogado por mérito administrativo."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Legislação Complementar — direitos humanos e leis especiais",
+          "texto": "AULA — LEGISLAÇÃO COMPLEMENTAR\nDeclaração Universal dos Direitos Humanos: dignidade, igualdade, vida, liberdade, segurança, proibição de tortura e escravidão, igualdade perante a lei, presunção de inocência, liberdade de pensamento, expressão, reunião e participação política.\nPacto de São José da Costa Rica: direitos civis e políticos, vida, integridade, liberdade, garantias judiciais, proteção judicial, liberdade de expressão e limites ao poder estatal.\nCódigo de Conduta da ONU para funcionários responsáveis pela aplicação da lei: servir à comunidade, proteger pessoas, respeitar direitos humanos, usar força só quando estritamente necessário e proporcional, manter sigilo, não praticar tortura nem corrupção.\nECA: criança e adolescente têm prioridade absoluta; ato infracional é conduta descrita como crime/contravenção praticada por adolescente, com medidas socioeducativas; crimes contra criança/adolescente têm proteção especial.\nImprobidade: atos dolosos de enriquecimento ilícito, prejuízo ao erário e violação de princípios, com sanções judiciais.\nTortura: constranger com violência/grave ameaça causando sofrimento físico/mental para obter informação, confissão, provocar ação/omissão, discriminar ou aplicar castigo pessoal; também submeter pessoa sob guarda a intenso sofrimento.\nAcesso à informação: publicidade é regra, sigilo é exceção; cidadão pode pedir informação pública, com prazos e recursos.\nAbuso de autoridade: agente público que, com finalidade específica de prejudicar, beneficiar ou por capricho/satisfação pessoal, pratica condutas previstas, como prisão ilegal, constrangimento, violação de domicílio sem amparo, obtenção de prova ilícita.\nArmas: aquisição, registro, porte, comercialização e SINARM são controlados; porte depende de autorização e requisitos, com regras específicas para militares e forças de segurança.",
+          "resumo": [
+            "Direitos humanos limitam o poder do Estado.",
+            "Força policial deve ser necessária e proporcional.",
+            "ECA: prioridade absoluta e ato infracional.",
+            "Tortura é crime grave.",
+            "Informação pública: publicidade é regra."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Publicidade ou sigilo é regra na Administração?",
+              "resposta": "Publicidade; sigilo é exceção."
+            },
+            {
+              "pergunta": "Ato infracional é praticado por quem?",
+              "resposta": "Adolescente."
+            },
+            {
+              "pergunta": "Uso da força deve ser como?",
+              "resposta": "Estritamente necessário e proporcional."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Tortura para obter confissão é:",
+              "alternativas": [
+                "Crime",
+                "Ato disciplinar apenas",
+                "Legítima defesa automática",
+                "Procedimento válido"
+              ],
+              "correta": 0,
+              "explicacao": "É crime previsto em lei especial."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Legislação de Interesse Policial-Militar",
+          "texto": "AULA — LEGISLAÇÃO POLICIAL-MILITAR\nDecreto-lei 667/1969 reorganiza Polícias Militares e Corpos de Bombeiros Militares, definindo subordinação aos governadores e papel como forças auxiliares/reserva do Exército. R-200 regulamenta organização, instrução, emprego e controle das PMs e Bombeiros. Lei Orgânica Nacional 14.751/2023 estabelece normas gerais de organização, competências, direitos, deveres, garantias e prerrogativas das PMs e Bombeiros.\nDecreto-lei 260/1970 trata da inatividade dos componentes da PMESP: reserva, reforma e hipóteses de passagem. Lei 616/1974 dispõe sobre organização básica da PMESP. Decreto 20.218/1982 define acidente em serviço. Lei Complementar 893/2001 é o Regulamento Disciplinar da PM: transgressões, sanções, comportamento, processo disciplinar e recursos. Decreto 55.588/2010 garante tratamento nominal de pessoas transexuais e travestis nos órgãos públicos estaduais. Lei Complementar 1.150/2011 trata de inatividade e promoção. Lei 18.442/2026 trata de efetivo, regime jurídico e regras gerais de promoção dos militares estaduais. Decreto 68.155/2023 regulamenta acesso à informação no Estado.\nPara prova, ligue cada norma ao assunto: organização, disciplina, inatividade, promoção, acidente em serviço, direitos e transparência. Exemplo: transgressão disciplinar e sanção estão no RDPM; passagem para reserva/reforma está na inatividade; estrutura da Corporação está na organização básica e Lei Orgânica.",
+          "resumo": [
+            "667/69 e R-200: organização das PMs.",
+            "Lei Orgânica Nacional: normas gerais.",
+            "RDPM: disciplina e sanções.",
+            "Inatividade: reserva e reforma.",
+            "Promoção e efetivo: leis estaduais recentes."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "RDPM trata de quê?",
+              "resposta": "Disciplina, transgressões e sanções."
+            },
+            {
+              "pergunta": "Inatividade envolve o quê?",
+              "resposta": "Reserva e reforma."
+            },
+            {
+              "pergunta": "Lei Orgânica Nacional é qual?",
+              "resposta": "Lei 14.751/2023."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Transgressão disciplinar na PMESP é tratada principalmente no:",
+              "alternativas": [
+                "Regulamento Disciplinar",
+                "Código Civil",
+                "ECA",
+                "Código de Trânsito"
+              ],
+              "correta": 0,
+              "explicacao": "Lei Complementar 893/2001."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Normas Administrativas PM — operação, DEJEM, COP e instruções",
+          "texto": "AULA — NORMAS ADMINISTRATIVAS DE INTERESSE PM\nO edital cobra normas internas de regime de trabalho, Vizinhança Solidária, substituição temporária de função de oficiais, Atividade Delegada, reintegração de posse, atendimento e registro de ocorrências, apoio psicossocial, disparo em colete/viatura, armas portáteis, busca domiciliar, Manual de Fundamentos de Polícia Ostensiva, PAAPM, NORSOP, material bélico, armas de incapacitação neuromuscular, perturbação de sossego, violência doméstica, DEJEM, mídias sociais, GESPOL, comando e controle, sistema de comando de incidentes, câmeras operacionais portáteis, movimentação, transportes, processo administrativo, continências/cerimonial, avaliação de desempenho, afastamentos, ocorrência com infração penal de PM, requisições de apresentação, uniformes e ICCs listadas.\nIdeias centrais: policiamento ostensivo previne e reprime com presença visível, legalidade, proporcionalidade e registro. Atividade Delegada é atuação PM em convênio com município, em folga, para fiscalização e ordem urbana conforme diretriz. DEJEM é diária especial por jornada extraordinária, voluntária e regulada, sem confundir com escala ordinária. Câmeras operacionais portáteis registram abordagem, protegem cidadão e policial, exigem acionamento conforme norma, preservação de imagens e sigilo. Busca domiciliar exige consentimento, mandado ou exceção constitucional como flagrante, desastre ou socorro. Violência doméstica exige acolhimento, proteção, registro, encaminhamento e fiscalização de medida protetiva. Perturbação de sossego exige constatação, orientação, registro e providências proporcionais. Mídias sociais exigem cuidado com imagem institucional, sigilo operacional e proibição de exposição indevida.\nGESPOL é gestão por resultados, indicadores e melhoria. Comando e controle organiza comunicação, despacho, monitoramento e resposta. SCIPM organiza incidentes complexos com comando, operações, planejamento, logística e comunicação. Processo administrativo PM apura fatos com contraditório e ampla defesa. Avaliação de desempenho mede fatores profissionais e comportamentais. Afastamentos incluem férias, licenças e dispensas conforme I-36-PM. Uniformes e continências expressam disciplina, hierarquia e apresentação.",
+          "resumo": [
+            "Policiamento ostensivo: presença, legalidade e proporcionalidade.",
+            "DEJEM é jornada extraordinária regulada.",
+            "COP registra abordagem e protege todos.",
+            "Busca domiciliar exige amparo constitucional.",
+            "Violência doméstica exige proteção e rede de apoio."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "DEJEM é o quê?",
+              "resposta": "Diária especial por jornada extraordinária de trabalho policial-militar."
+            },
+            {
+              "pergunta": "COP serve para quê?",
+              "resposta": "Registrar atuação, transparência e prova."
+            },
+            {
+              "pergunta": "Busca domiciliar sem mandado pode ocorrer quando?",
+              "resposta": "Consentimento ou exceção constitucional, como flagrante, desastre ou socorro."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Atividade Delegada é:",
+              "alternativas": [
+                "Atuação em convênio com município, conforme diretriz",
+                "Folga obrigatória",
+                "Punição disciplinar",
+                "Curso interno"
+              ],
+              "correta": 0,
+              "explicacao": "É serviço extraordinário conveniado."
+            }
+          ]
+        },
+        {
+          "titulo": "Quiridão — Redação — CHQAOPM",
+          "texto": "AULA — REDAÇÃO DISSERTATIVO-ARGUMENTATIVA\n\nA redação pede um texto em prosa defendendo um ponto de vista sobre um tema, usando os textos de apoio como referência, mas sem copiar nem depender deles. Fuga completa ao tema ou ao gênero zera a prova.\n\nEstrutura segura:\nIntrodução: apresente o tema e deixe clara a sua tese. Exemplo de tese: “A ampliação do acesso digital à Justiça só será democrática se vier acompanhada de atendimento presencial para quem não domina a tecnologia.”\nDesenvolvimento 1: explique uma causa ou aspecto do problema e dê exemplo.\nDesenvolvimento 2: mostre consequência, outro lado ou solução, sempre ligando à tese.\nConclusão: retome a tese e feche com proposta ou síntese, sem trazer ideia totalmente nova.\n\nCoerência é o texto fazer sentido sem contradição. Coesão é ligar as partes com expressões como “além disso”, “por outro lado”, “consequentemente”, “portanto”. Evite “eu acho”, “você”, gírias e frases como “no texto 1 diz”. O texto deve ser autônomo: quem lê só a sua redação precisa entender o assunto.\n\nTreino: escolha um tema, gaste 5 minutos planejando tese e dois argumentos, escreva em 40 minutos e revise concordância, crase, pontuação e repetições.",
+          "resumo": [
+            "Gênero: dissertação-argumentativa em prosa.",
+            "Fuga total ao tema ou ao gênero = nota zero.",
+            "Introdução apresenta tema e tese.",
+            "Desenvolvimento sustenta a tese com argumentos e repertório.",
+            "Conclusão retoma e fecha, sem ideia nova solta.",
+            "Texto precisa ter autonomia: não depender dos textos de apoio.",
+            "Evitar eu, você e referência direta à proposta.",
+            "Coesão liga parágrafos e ideias sem contradição."
+          ],
+          "flashcards": [
+            {
+              "pergunta": "Qual é a estrutura básica?",
+              "resposta": "Introdução, desenvolvimento e conclusão."
+            },
+            {
+              "pergunta": "O que zera a redação?",
+              "resposta": "Fuga completa ao tema ou ao gênero."
+            },
+            {
+              "pergunta": "A conclusão pode trazer ideia totalmente nova?",
+              "resposta": "Não; deve decorrer do que foi defendido."
+            }
+          ],
+          "perguntas": [
+            {
+              "pergunta": "Na redação do TJSP, deve-se evitar principalmente:",
+              "alternativas": [
+                "Tese clara",
+                "Primeira pessoa do singular e referência direta à proposta",
+                "Conclusão",
+                "Argumentos"
+              ],
+              "correta": 1,
+              "explicacao": "O edital indica penalidade para esses usos."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

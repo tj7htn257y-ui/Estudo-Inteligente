@@ -1,9 +1,9 @@
-const VERSION='1.1';let dados=JSON.parse(localStorage.getItem('estudoInteligente')||'{"nome":"","pastas":[]}');let pastaAtual=null,materiaAtual=null;
+const VERSION='1.2';let dados=JSON.parse(localStorage.getItem('estudoInteligente')||'{"nome":"","pastas":[]}');let pastaAtual=null,materiaAtual=null;
 const $=id=>document.getElementById(id);const salvar=()=>localStorage.setItem('estudoInteligente',JSON.stringify(dados));const esc=s=>(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function mostrar(id){['telaInicio','telaPasta','telaMateria','telaBackup'].forEach(x=>$(x).classList.toggle('oculto',x!==id));window.scrollTo(0,0)}
 function renderNome(){$('nomeUsuario').value=dados.nome||'';$('bemVindo').style.display=dados.nome?'block':'none';$('bemVindo').textContent=dados.nome?'Bem-vindo, '+dados.nome:''}
 function salvarNome(){dados.nome=$('nomeUsuario').value.trim();salvar();renderNome();alert('Nome salvo neste aparelho.')}
-function criarPasta(){const nome=$('pastaNome').value.trim();if(!nome)return alert('Dê um nome para a pasta.');dados.pastas.push({id:Date.now(),nome,tipo:$('pastaTipo').value,edital:$('pastaEdital').value.trim(),materias:[]});$('pastaNome').value='';$('pastaEdital').value='';salvar();renderPastas()}
+function criarPasta(){const nome=$('pastaNome').value.trim();if(!nome)return alert('Dê um nome para a pasta.');const pasta={id:Date.now(),nome,tipo:$('pastaTipo').value,edital:'',materias:[]};dados.pastas.push(pasta);$('pastaNome').value='';salvar();renderPastas();abrirPasta(pasta.id)}
 function renderPastas(){$('listaPastas').innerHTML=dados.pastas.length?dados.pastas.map(p=>`<div class="pasta"><span class="badge">${esc(p.tipo)}</span><h3>${esc(p.nome)}</h3><p class="muted">${p.materias.length} matéria(s)${p.edital?' · com edital':''}</p><button onclick="abrirPasta(${p.id})">Abrir pasta</button></div>`).join(''):'<p class="muted">Nenhuma pasta ainda. Crie a primeira acima.</p>'}
 function abrirPasta(id){pastaAtual=dados.pastas.find(p=>p.id===id);$('pastaTitulo').textContent=pastaAtual.nome;$('pastaMeta').textContent=pastaAtual.tipo+' · '+pastaAtual.materias.length+' matéria(s)';$('editalPasta').value=pastaAtual.edital||'';renderMaterias();mostrar('telaPasta')}
 function voltarInicio(){renderPastas();mostrar('telaInicio')}function voltarPasta(){abrirPasta(pastaAtual.id)}

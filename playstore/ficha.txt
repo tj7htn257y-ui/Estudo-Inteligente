@@ -1,0 +1,17 @@
+ESTUDO INTELIGENTE — FICHA PLAY STORE (rascunho, não publicar sem decisão do dono)
+
+Nome: Estudo Inteligente
+Descrição curta: Pastas de concurso ou curso, resumos, áudio, flashcards e revisão espaçada.
+
+Descrição completa:
+O Estudo Inteligente começa em branco: você cria a pasta do concurso ou curso, cola o edital e alimenta as matérias escrevendo, ditando, fotografando o caderno ou enviando PDF.
+O aplicativo salva seu material na sua memória de estudo, gera resumo inteligente priorizando os termos do edital, cria flashcards e perguntas, lê a matéria em áudio e programa a revisão espaçada em 1, 3, 7, 10 e 30 dias para você voltar no conteúdo antes de esquecer.
+Tudo fica organizado dentro da pasta do concurso ou curso: edital, matérias, explicação, resumo, flashcards e perguntas.
+Nesta versão, os dados ficam no aparelho, sem login. Exporte o backup para guardar suas pastas.
+
+Categoria sugerida: Educação
+Contato: wandrevs3@gmail.com
+Privacidade: https://tj7htn257y-ui.github.io/Estudo-Inteligente/privacidade.html
+Apagar dados: https://tj7htn257y-ui.github.io/Estudo-Inteligente/excluir-dados.html
+
+Não prometer: IA que pesquisa qualquer edital sozinha, conexão com assistente externo, login/senha de terceiros, aprovação garantida.

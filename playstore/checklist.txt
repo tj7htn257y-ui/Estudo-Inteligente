@@ -1,0 +1,17 @@
+PLAY STORE — SUPORTE PREPARADO, SEM PUBLICAR E SEM PAGAR
+
+Pronto/preparado:
+- Aplicativo em branco, genérico, sem nome pessoal de assistente na tela.
+- privacidade.html e excluir-dados.html no repositório.
+- Ícones PNG 192/512 gerados localmente em icon-192.png e icon-512.png (enviar no pacote).
+- Ficha honesta em ficha.txt.
+- Suporte Supabase desligado em supabase/.
+
+Falta, só quando o dono decidir publicar:
+- Conta de desenvolvedor Google Play (taxa única) e identidade verificada.
+- Pacote Android .aab (TWA) com package definitivo, chave de assinatura guardada fora do repositório, com backup em dois lugares seguros.
+- assetlinks.json na raiz do domínio tj7htn257y-ui.github.io/.well-known/, com a impressão digital da chave.
+- Imagem de destaque 1024x500 e capturas reais do aplicativo.
+- Formulários: segurança de dados, classificação de conteúdo, público-alvo, anúncios (não há), acesso ao aplicativo.
+- Teste fechado conforme exigência da conta, feedback e correções.
+- Revisar privacidade/exclusão se login Supabase for ligado.
